@@ -39,17 +39,17 @@ const bootKey = () => { const b = BRANDS[A.brand]; if (!b) return null; return t
 
 const GPUS = {
   'nv-new': { s: 'w', label: 'NVIDIA GTX 16 or RTX 20 to 50', short: 'NVIDIA', text: "Stambha's best-supported graphics, with its own Metal driver." },
-  'amd-rx67': { s: 'x', label: 'AMD Radeon RX 6000 or 7000', short: 'Radeon RX 6000/7000', text: 'Experimental. They reach the macOS desktop, but some apps may draw wrong. The RX 6500 XT can stay on a black screen with only the pointer.' },
+  'amd-rx67': { s: 'w', label: 'AMD Radeon RX 6000 or 7000', short: 'Radeon RX 6000/7000', text: 'They run macOS, but some apps may draw wrong. The RX 6500 XT can stay on a black screen with only the pointer.' },
   'intel-igpu': { s: 'x', label: 'Intel Iris Xe or UHD, built in', short: 'Intel built-in', text: "Experimental. Reaches the desktop, slower than a graphics card, and some apps may draw wrong. Core Ultra 200V (Lunar Lake) and newer don't reach a usable desktop yet." },
-  'amd-apu': { s: 't', label: 'AMD Radeon built into a Ryzen', short: 'Ryzen built-in', text: "Early. Some start since 0.6.6, but they aren't on the tested list yet. Try it and send a log either way." },
-  'amd-rx9': { s: 't', label: 'AMD Radeon RX 9000', short: 'Radeon RX 9000', text: 'In testing. Early builds are in the Discord, not in the normal download yet.' },
+  'amd-apu': { s: 'x', label: 'AMD Radeon built into a Ryzen', short: 'Ryzen built-in', text: 'Experimental. Some reach the desktop since 0.6.6, others stop at a black screen. Try it and send a log either way.' },
+  'amd-rx9': { s: 'w', label: 'AMD Radeon RX 9000', short: 'Radeon RX 9000', text: 'They run macOS, but some apps may draw wrong.' },
   'amd-old': { s: 'n', label: 'AMD Radeon RX 400 or 500', short: 'Radeon RX 400/500', text: "These cards lack a graphics feature macOS needs, so they can't run it." },
   'nv-old': { s: 'n', label: 'NVIDIA older than GTX 16', short: 'older NVIDIA', text: "GTX 10 series and older can't run it." },
   other: { s: 'u', label: 'Something else', short: 'other graphics', text: 'Not on the list yet (for example Intel Arc, or Radeon RX 5000 and Vega). Ask in #help with your model before you start.' },
 };
 const WIFI = {
-  works: [['rtl8852ce', 'Realtek RTL8852CE'], ['ax201', 'Intel AX201'], ['ax211', 'Intel AX211'], ['mt7922', 'MediaTek MT7922 / AMD RZ616']],
-  exp: [['ax200', 'Intel AX200'], ['ax210', 'Intel AX210'], ['be200', 'Intel BE200'], ['be201', 'Intel BE201'], ['mt7902', 'MediaTek MT7902'], ['mt7920', 'MediaTek MT7920'], ['mt7921', 'MediaTek MT7921'], ['mt7925', 'MediaTek MT7925'], ['rtl8822ce', 'Realtek RTL8822CE'], ['rtl8821ce', 'Realtek RTL8821CE'], ['rtl8852be', 'Realtek RTL8852BE'], ['bcm4350', 'Broadcom BCM4350 (Dell DW1820A)']],
+  works: [['rtl8852ce', 'Realtek RTL8852CE'], ['ax201', 'Intel AX201'], ['ax211', 'Intel AX211'], ['mt7922', 'MediaTek MT7922 / AMD RZ616'], ['mt7921', 'MediaTek MT7921']],
+  exp: [['ax200', 'Intel AX200'], ['ax210', 'Intel AX210'], ['be200', 'Intel BE200'], ['be201', 'Intel BE201'], ['mt7902', 'MediaTek MT7902'], ['mt7920', 'MediaTek MT7920'], ['mt7925', 'MediaTek MT7925'], ['rtl8822ce', 'Realtek RTL8822CE'], ['rtl8821ce', 'Realtek RTL8821CE'], ['rtl8852be', 'Realtek RTL8852BE'], ['bcm4350', 'Broadcom BCM4350 (Dell DW1820A)']],
   none: [['intel-old', 'Intel older than AX200 (3165, 8260, 9260…)'], ['bcm-other', 'Another Broadcom card'], ['unknown', "I don't know"]],
 };
 const wifiOf = id => { for (const g of ['works', 'exp', 'none']) { const f = WIFI[g].find(w => w[0] === id); if (f) return { g, name: f[1] }; } return null; };

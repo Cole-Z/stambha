@@ -59,10 +59,10 @@
       <p class="how">Press <kbd class="key">Ctrl</kbd> <kbd class="key">Shift</kbd> <kbd class="key">Esc</kbd> for Task Manager, then Performance. The GPU entries name it. Laptops often show two: pick the NVIDIA or Radeon one if there is one.</p>
       <div class="opts">
         <div class="opt"><input type="radio" name="gpu" value="nv-new" id="g1"><label for="g1"><b><i class="dot w" aria-hidden="true"></i>NVIDIA GTX 16, RTX 20 to 50</b><small>Like GTX 1650, RTX 3060, RTX 4070</small></label></div>
-        <div class="opt"><input type="radio" name="gpu" value="amd-rx67" id="g2"><label for="g2"><b><i class="dot x" aria-hidden="true"></i>AMD Radeon RX 6000 or 7000</b><small>Like RX 6600, RX 7800 XT</small></label></div>
+        <div class="opt"><input type="radio" name="gpu" value="amd-rx67" id="g2"><label for="g2"><b><i class="dot w" aria-hidden="true"></i>AMD Radeon RX 6000 or 7000</b><small>Like RX 6600, RX 7800 XT</small></label></div>
         <div class="opt"><input type="radio" name="gpu" value="intel-igpu" id="g3"><label for="g3"><b><i class="dot x" aria-hidden="true"></i>Intel Iris Xe or UHD</b><small>Built into the processor</small></label></div>
-        <div class="opt"><input type="radio" name="gpu" value="amd-apu" id="g4"><label for="g4"><b><i class="dot t" aria-hidden="true"></i>AMD Radeon, built into a Ryzen</b><small>Like Radeon 680M, Vega 8</small></label></div>
-        <div class="opt"><input type="radio" name="gpu" value="amd-rx9" id="g5"><label for="g5"><b><i class="dot t" aria-hidden="true"></i>AMD Radeon RX 9000</b><small>Like RX 9070 XT</small></label></div>
+        <div class="opt"><input type="radio" name="gpu" value="amd-apu" id="g4"><label for="g4"><b><i class="dot x" aria-hidden="true"></i>AMD Radeon, built into a Ryzen</b><small>Like Radeon 680M, Vega 8</small></label></div>
+        <div class="opt"><input type="radio" name="gpu" value="amd-rx9" id="g5"><label for="g5"><b><i class="dot w" aria-hidden="true"></i>AMD Radeon RX 9000</b><small>Like RX 9070 XT</small></label></div>
         <div class="opt"><input type="radio" name="gpu" value="amd-old" id="g6"><label for="g6"><b><i class="dot n" aria-hidden="true"></i>AMD Radeon RX 400 or 500</b><small>Like RX 580</small></label></div>
         <div class="opt"><input type="radio" name="gpu" value="nv-old" id="g7"><label for="g7"><b><i class="dot n" aria-hidden="true"></i>NVIDIA older than GTX 16</b><small>Like GTX 1060, GTX 970</small></label></div>
         <div class="opt"><input type="radio" name="gpu" value="other" id="g8"><label for="g8"><b><i class="dot u" aria-hidden="true"></i>Something else</b><small>Intel Arc, Radeon RX 5000, Vega…</small></label></div>
@@ -100,6 +100,7 @@
             <div class="opt"><input type="radio" name="wifi" value="ax201" id="w2"><label for="w2"><b>Intel AX201</b></label></div>
             <div class="opt"><input type="radio" name="wifi" value="ax211" id="w3"><label for="w3"><b>Intel AX211</b></label></div>
             <div class="opt"><input type="radio" name="wifi" value="mt7922" id="w4"><label for="w4"><b>MediaTek MT7922 / AMD RZ616</b></label></div>
+            <div class="opt"><input type="radio" name="wifi" value="mt7921" id="w11"><label for="w11"><b>MediaTek MT7921</b></label></div>
           </div>
           <h3><i class="dot x" aria-hidden="true"></i>Experimental</h3>
           <div class="opts">
@@ -109,7 +110,6 @@
             <div class="opt"><input type="radio" name="wifi" value="be201" id="w8"><label for="w8"><b>Intel BE201</b></label></div>
             <div class="opt"><input type="radio" name="wifi" value="mt7902" id="w9"><label for="w9"><b>MediaTek MT7902</b></label></div>
             <div class="opt"><input type="radio" name="wifi" value="mt7920" id="w10"><label for="w10"><b>MediaTek MT7920</b></label></div>
-            <div class="opt"><input type="radio" name="wifi" value="mt7921" id="w11"><label for="w11"><b>MediaTek MT7921</b></label></div>
             <div class="opt"><input type="radio" name="wifi" value="mt7925" id="w12"><label for="w12"><b>MediaTek MT7925</b></label></div>
             <div class="opt"><input type="radio" name="wifi" value="rtl8822ce" id="w13"><label for="w13"><b>Realtek RTL8822CE</b></label></div>
             <div class="opt"><input type="radio" name="wifi" value="rtl8821ce" id="w14"><label for="w14"><b>Realtek RTL8821CE</b></label></div>
