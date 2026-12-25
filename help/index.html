@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>Help · Stambha</title>
+<link rel="icon" href="../stambha-icon.svg">
+<style>
+:root{--page:#f2f2f7;--card:#fff;--ink:#000;--dim:#6b6b70;--line:rgba(60,60,67,.18);--blue:#007aff;--orange:#ff9500}
+@media (prefers-color-scheme:dark){:root{--page:#000;--card:#1c1c1e;--ink:#fff;--dim:#98989f;--line:rgba(84,84,88,.6);--blue:#0a84ff;--orange:#ff9f0a}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--page);color:var(--ink);font:17px/1.42 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;padding:max(44px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(40px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
+main{max-width:480px;margin:0 auto}
+.sign{display:block;width:64px;height:64px;margin:0 auto 18px}
+h1{font-size:28px;line-height:1.16;font-weight:700;letter-spacing:-.015em;text-align:center;text-wrap:balance;margin-bottom:28px}
+h2{font-size:13px;font-weight:400;color:var(--dim);margin:28px 16px 7px}
+.card{background:var(--card);border-radius:14px;overflow:hidden}
+ol{list-style:none;padding:0;counter-reset:n}
+li{counter-increment:n;padding:14px 16px 14px 54px;position:relative}
+li::before{content:counter(n);position:absolute;left:16px;top:13px;width:25px;height:25px;border-radius:50%;background:var(--blue);color:#fff;font-size:14px;font-weight:600;line-height:25px;text-align:center}
+li+li::after,dt+dd+dt::before{content:"";position:absolute;top:0;left:54px;right:0;height:1px;background:var(--line)}
+button{width:100%;border:0;border-radius:14px;padding:15px;background:var(--blue);color:#fff;font:600 17px/1.3 inherit;font-family:inherit;cursor:pointer}
+button:disabled{opacity:.55}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.note{color:var(--dim);font-size:13px;margin:9px 16px 0}
+#state{font-size:15px;color:var(--ink);margin:12px 16px 0;text-align:center}
+#state:empty{display:none}
+details{margin-top:14px}
+summary{color:var(--blue);font-size:15px;padding:6px 16px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+dl{display:grid;grid-template-columns:auto 1fr;gap:9px 16px;padding:14px 16px;font-size:14px}
+dt{color:var(--dim)}dd{overflow-wrap:anywhere}
+dt+dd+dt::before{content:none}
+footer{text-align:center;margin-top:34px;font-size:15px}
+a{color:var(--blue);text-decoration:none}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<svg class="sign" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="var(--orange)"/><rect x="28.6" y="15" width="6.8" height="22" rx="3.4" fill="#fff"/><circle cx="32" cy="45" r="4" fill="#fff"/></svg>
+<h1 id="title">macOS could not start</h1>
+<h2>What to do</h2>
+<ol class="card" id="steps"><li>Scan the picture on the PC’s screen with your phone. This page then says what helps on that PC.</li></ol>
+<section id="report" hidden>
+<h2>Did that not help?</h2>
+<button id="send" type="button">Send a Report</button>
+<p id="state" role="status"></p>
+<p class="note">It says what happened and which parts the PC has. No names, files or serial numbers.</p>
+<details><summary>Show everything it sends</summary><dl class="card" id="facts"></dl></details>
+</section>
+<footer><a href="https://discord.gg/M66z9fPJy5" rel="noreferrer">Ask on Discord</a></footer>
+</main>
+<script type="module" src="help.js"></script>
+</body>
+</html>
